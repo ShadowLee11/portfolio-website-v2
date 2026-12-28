@@ -1,0 +1,24 @@
+export type Category = "AI" | "Full-stack" | "Systems" | "Tools";
+export interface Project { name: string; title: string; desc: string; category: Category; stack: string[]; featured?: boolean; accent: string; }
+const gh = (n: string) => `https://github.com/ShadowLee11/${n}`;
+export const projects: (Project & { url: string })[] = ([
+  { name:"redis-from-scratch", title:"Redis From Scratch", desc:"Redis-compatible in-memory store: RESP2 parser, TCP server, TTL expiry, hashes, lists, snapshot persistence and CLI — zero runtime deps.", category:"Systems", stack:["TypeScript","Node.js","TCP","RESP"], featured:true, accent:"#ff5c39" },
+  { name:"rag-doc-chatbot", title:"RAG Doc Chatbot", desc:"Local-first document chat with inline citations, hybrid BM25 + TF-IDF retrieval for English/Korean, chunk inspector and eval harness.", category:"AI", stack:["Next.js","TypeScript","RAG","Gemini"], featured:true, accent:"#8b5cf6" },
+  { name:"korean-job-analyzer-extension", title:"Korean Job Analyzer", desc:"Chrome extension that analyzes Korean job postings, extracts requirements and scores fit for foreign developers in Seoul.", category:"Tools", stack:["TypeScript","Chrome Extension","NLP"], featured:true, accent:"#22d3ee" },
+  { name:"ai-pr-reviewer", title:"AI PR Reviewer", desc:"Automated pull-request review with diff analysis, risk flags and actionable inline suggestions.", category:"AI", stack:["Next.js","TypeScript","LLM"], accent:"#a78bfa" },
+  { name:"realtime-collab-board", title:"Realtime Collab Board", desc:"Multiplayer board with live cursors, presence and conflict-free shared state.", category:"Full-stack", stack:["Next.js","WebSockets","TypeScript"], accent:"#34d399" },
+  { name:"ai-resume-analyzer", title:"AI Resume Analyzer", desc:"Resume scoring against job descriptions with keyword gaps and rewrite suggestions.", category:"AI", stack:["Next.js","TypeScript","LLM"], accent:"#f472b6" },
+  { name:"job-application-tracker", title:"Job Application Tracker", desc:"Pipeline tracker for applications, deadlines, follow-ups and response analytics.", category:"Tools", stack:["Next.js","TypeScript","Charts"], accent:"#fbbf24" },
+  { name:"ecommerce-storefront", title:"E-commerce Storefront", desc:"Product catalog, cart, checkout flow and order management with seed data.", category:"Full-stack", stack:["Next.js","TypeScript","Payments UI"], accent:"#fb7185" },
+  { name:"expense-tracker-pwa", title:"Expense Tracker PWA", desc:"Offline-first budgeting PWA with categories, charts and installable app shell.", category:"Tools", stack:["Next.js","PWA","TypeScript"], accent:"#4ade80" },
+  { name:"url-shortener-analytics", title:"URL Shortener + Analytics", desc:"Short links with click analytics, referrers, geography and QR generation.", category:"Full-stack", stack:["Next.js","TypeScript","Analytics"], accent:"#38bdf8" },
+  { name:"llm-eval-platform", title:"LLM Eval Platform", desc:"Prompt evaluation harness: datasets, scoring rubrics, run comparison and regression tracking.", category:"AI", stack:["Next.js","TypeScript","Evals"], accent:"#c084fc" },
+  { name:"distributed-task-queue", title:"Distributed Task Queue", desc:"Job queue with workers, retries, backoff, dead-letter handling and monitoring.", category:"Systems", stack:["TypeScript","Node.js","Queues"], accent:"#f97316" },
+  { name:"realtime-analytics-pipeline", title:"Realtime Analytics Pipeline", desc:"Event ingestion and streaming aggregation with live dashboards.", category:"Systems", stack:["TypeScript","Streaming","Charts"], accent:"#2dd4bf" },
+  { name:"saas-ops-dashboard", title:"SaaS Ops Dashboard", desc:"Operations console: metrics, users, billing health and incident views.", category:"Full-stack", stack:["Next.js","TypeScript","Dashboard"], accent:"#60a5fa" },
+  { name:"recommendation-engine", title:"Recommendation Engine", desc:"Content + collaborative filtering recommender with explainable ranking.", category:"AI", stack:["TypeScript","ML","Ranking"], accent:"#e879f9" },
+  { name:"realtime-messaging-app", title:"Realtime Messaging App", desc:"Chat with rooms, typing indicators, reactions and message history.", category:"Full-stack", stack:["Next.js","WebSockets","TypeScript"], accent:"#818cf8" },
+  { name:"quiz-education-app", title:"Quiz Education App", desc:"Adaptive quizzes with progress tracking, streaks and category mastery.", category:"Tools", stack:["Next.js","TypeScript","Education"], accent:"#facc15" },
+  { name:"portfolio-website", title:"Portfolio Website v1", desc:"First portfolio iteration — project showcase with search and filters, deployed on Vercel.", category:"Tools", stack:["Next.js","TypeScript","Vercel"], accent:"#94a3b8" },
+] as Project[]).map(p => ({ ...p, url: gh(p.name) }));
+export const categories = ["All","AI","Full-stack","Systems","Tools"] as const;
