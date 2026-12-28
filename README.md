@@ -4,11 +4,11 @@ Advanced-design portfolio for **A D M Tanim Tasnam** ([@ShadowLee11](https://git
 
 ## Screenshots
 
-Real captures of the production build (Chrome headless; desktop 1440×900, mobile 390×844). Both captures show the hero from the top of the page — headline first — with the warm amber/copper color grading, the Inter headline and JetBrains Mono labels, and the interactive Three.js sculpture.
+Real captures of the production build (Chrome headless; desktop 1440×900, mobile 390×844). Both captures show the hero from the top of the page — headline first — with the burnt-orange/off-white/black editorial grading, the ghost TANIM outline type, the Inter headline and JetBrains Mono labels, and the interactive Three.js sculpture in its black card.
 
 | Desktop — 1440×900 | Mobile — 390×844 |
 | --- | --- |
-| <img src="docs/screenshots/home-desktop.png" alt="Portfolio v2 home page on desktop: dark hero with the headline and the interactive Three.js wireframe torus-knot sculpture" width="720" /> | <img src="docs/screenshots/home-mobile.png" alt="Portfolio v2 home page on mobile: warm-graded hero from the top of the page with the headline, intro, buttons and the top of the interactive Three.js torus-knot sculpture" width="300" /> |
+| <img src="docs/screenshots/home-desktop.png" alt="Portfolio v2 home page on desktop: burnt-orange editorial hero with grid lines, plus markers, ghost TANIM outline type, the uppercase headline and the black card holding the interactive Three.js wireframe torus-knot sculpture" width="720" /> | <img src="docs/screenshots/home-mobile.png" alt="Portfolio v2 home page on mobile: burnt-orange editorial hero from the top of the page with ghost TANIM outline type, the uppercase headline, intro, buttons and the black card with the interactive Three.js torus-knot sculpture" width="300" /> |
 
 ## Highlights
 

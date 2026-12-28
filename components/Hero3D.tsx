@@ -20,17 +20,17 @@ export default function Hero3D() {
 
     const core = new THREE.Mesh(
       new THREE.TorusKnotGeometry(1.55, 0.48, 180, 28),
-      new THREE.MeshStandardMaterial({ color: 0xf0a03c, roughness: 0.3, metalness: 0.7, wireframe: true, transparent: true, opacity: 0.88 })
+      new THREE.MeshStandardMaterial({ color: 0xff5a1f, roughness: 0.3, metalness: 0.7, wireframe: true, transparent: true, opacity: 0.88 })
     );
     const inner = new THREE.Mesh(
       new THREE.IcosahedronGeometry(1.05, 1),
-      new THREE.MeshStandardMaterial({ color: 0xff7a45, roughness: 0.18, metalness: 0.75, flatShading: true, transparent: true, opacity: 0.85 })
+      new THREE.MeshStandardMaterial({ color: 0xf2ede6, roughness: 0.35, metalness: 0.75, flatShading: true, transparent: true, opacity: 0.85 })
     );
     scene.add(core, inner);
 
     const shards: THREE.Mesh[] = [];
     const shardGeo = new THREE.OctahedronGeometry(0.22, 0);
-    const cols = [0xf5b544, 0xe07a3f, 0xffd98a, 0xc96f4a, 0xa3b18a];
+    const cols = [0xff4d00, 0xf2ede6, 0xff8a50, 0xc2410c, 0x8a7f70];
     for (let i = 0; i < 14; i++) {
       const m = new THREE.Mesh(shardGeo, new THREE.MeshStandardMaterial({ color: cols[i % cols.length], roughness: 0.3, metalness: 0.6, flatShading: true }));
       const a = (i / 14) * Math.PI * 2;
@@ -41,12 +41,12 @@ export default function Hero3D() {
     const N = 550, pos = new Float32Array(N * 3);
     for (let i = 0; i < N; i++) { pos[i * 3] = (Math.random() - 0.5) * 16; pos[i * 3 + 1] = (Math.random() - 0.5) * 10; pos[i * 3 + 2] = (Math.random() - 0.5) * 6 - 2; }
     pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-    const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xfcd9a8, size: 0.035, transparent: true, opacity: 0.7 }));
+    const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xf2ede6, size: 0.035, transparent: true, opacity: 0.7 }));
     scene.add(particles);
 
     scene.add(new THREE.AmbientLight(0xfff1dd, 0.5));
-    const key = new THREE.PointLight(0xf59e0b, 70); key.position.set(5, 4, 6); scene.add(key);
-    const rim = new THREE.PointLight(0xff8a5c, 42); rim.position.set(-6, -3, 4); scene.add(rim);
+    const key = new THREE.PointLight(0xff4d00, 80); key.position.set(5, 4, 6); scene.add(key);
+    const rim = new THREE.PointLight(0xffb59d, 36); rim.position.set(-6, -3, 4); scene.add(rim);
 
     let mx = 0, my = 0, dragX = 0, dragY = 0, dragging = false, lx = 0, ly = 0, vel = 0;
     const onMove = (e: PointerEvent) => {
