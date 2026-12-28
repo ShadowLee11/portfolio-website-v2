@@ -1,6 +1,6 @@
-# Portfolio Website v2 — Tanim Tasnam Preetom
+# Portfolio Website v2 — A D M Tanim Tasnam
 
-Advanced-design portfolio for **Tanim Tasnam Preetom** ([@ShadowLee11](https://github.com/ShadowLee11)), Seoul-based full-stack & AI developer. A ground-up redesign of [portfolio-website](https://github.com/ShadowLee11/portfolio-website) — dark premium aesthetic, real 3D, and interactive motion throughout.
+Advanced-design portfolio for **A D M Tanim Tasnam** ([@ShadowLee11](https://github.com/ShadowLee11)), Seoul-based full-stack & AI developer. A ground-up redesign of [portfolio-website](https://github.com/ShadowLee11/portfolio-website) — dark premium aesthetic, real 3D, and interactive motion throughout.
 
 ## Screenshots
 

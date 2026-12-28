@@ -65,7 +65,7 @@ export default function Portfolio() {
           <div className="grid lg:grid-cols-[1.15fr_.85fr] gap-10 items-center"><div>
           <p className="reveal font-mono text-cyan-300 text-sm mb-5">{"// Seoul, South Korea — open to full-stack & AI roles"}</p>
           <h1 className="reveal text-[13vw] sm:text-7xl lg:text-8xl font-extrabold leading-[0.98] tracking-tight">
-            Tanim Tasnam<br /><span className="grad">Preetom builds</span><br />systems that ship.
+            A D M Tanim<br /><span className="grad">Tasnam builds</span><br />systems that ship.
           </h1>
           <p className="reveal mt-7 max-w-2xl text-lg text-slate-300">
             Full-stack &amp; AI developer. I don&apos;t just use frameworks — I rebuild the primitives:
@@ -183,7 +183,7 @@ export default function Portfolio() {
         </div>
       </section>
       <footer className="border-t border-white/[0.07] py-8 px-5 text-center text-sm text-slate-500">
-        © 2026 Tanim Tasnam Preetom · ShadowLee11 · Seoul · Built with Next.js + TypeScript
+        © 2026 A D M Tanim Tasnam · ShadowLee11 · Seoul · Built with Next.js + TypeScript
       </footer>
     </main>
   );
