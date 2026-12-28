@@ -73,7 +73,7 @@ export default function Portfolio() {
         <div className="gridbg absolute inset-0" aria-hidden />
         <div className="relative max-w-6xl mx-auto">
           <div className="grid lg:grid-cols-[1.08fr_.92fr] gap-8 lg:gap-6 items-center"><div>
-          <p className="reveal inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/[0.07] px-3 sm:px-3.5 py-1.5 font-mono text-[10.5px] sm:text-xs text-amber-200">
+          <p className="reveal inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-amber-400/30 bg-amber-400/[0.07] px-2 sm:px-3.5 py-1.5 font-mono text-[10px] sm:text-xs text-amber-200">
             <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" aria-hidden />
             Seoul, South Korea — open to full-stack &amp; AI roles
           </p>

@@ -4,11 +4,11 @@ Advanced-design portfolio for **A D M Tanim Tasnam** ([@ShadowLee11](https://git
 
 ## Screenshots
 
-Real captures of the production build (Chrome headless; desktop 1440×900, mobile 390×844 scrolled slightly so the interactive Three.js hero is in frame).
+Real captures of the production build (Chrome headless; desktop 1440×900, mobile 390×844). Both captures show the hero from the top of the page — headline first — with the warm amber/copper color grading, the Inter headline and JetBrains Mono labels, and the interactive Three.js sculpture.
 
 | Desktop — 1440×900 | Mobile — 390×844 |
 | --- | --- |
-| <img src="docs/screenshots/home-desktop.png" alt="Portfolio v2 home page on desktop: dark hero with the headline and the interactive Three.js wireframe torus-knot sculpture" width="720" /> | <img src="docs/screenshots/home-mobile.png" alt="Portfolio v2 home page on mobile: interactive Three.js 3D hero, hero stats and terminal card" width="300" /> |
+| <img src="docs/screenshots/home-desktop.png" alt="Portfolio v2 home page on desktop: dark hero with the headline and the interactive Three.js wireframe torus-knot sculpture" width="720" /> | <img src="docs/screenshots/home-mobile.png" alt="Portfolio v2 home page on mobile: warm-graded hero from the top of the page with the headline, intro, buttons and the top of the interactive Three.js torus-knot sculpture" width="300" /> |
 
 ## Highlights
 
