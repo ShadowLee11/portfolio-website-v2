@@ -2,8 +2,13 @@
 
 Advanced-design portfolio for **Tanim Tasnam Preetom** ([@ShadowLee11](https://github.com/ShadowLee11)), Seoul-based full-stack & AI developer. A ground-up redesign of [portfolio-website](https://github.com/ShadowLee11/portfolio-website) — dark premium aesthetic, real 3D, and interactive motion throughout.
 
-<!-- DEMO_LINK -->
-<!-- SCREENSHOTS -->
+## Screenshots
+
+Real captures of the production build (Chrome headless; desktop 1440×900, mobile 390×844 scrolled slightly so the interactive Three.js hero is in frame).
+
+| Desktop — 1440×900 | Mobile — 390×844 |
+| --- | --- |
+| <img src="docs/screenshots/home-desktop.png" alt="Portfolio v2 home page on desktop: dark hero with the headline and the interactive Three.js wireframe torus-knot sculpture" width="720" /> | <img src="docs/screenshots/home-mobile.png" alt="Portfolio v2 home page on mobile: interactive Three.js 3D hero, hero stats and terminal card" width="300" /> |
 
 ## Highlights
 
