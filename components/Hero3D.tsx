@@ -12,25 +12,25 @@ export default function Hero3D() {
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
-    camera.position.z = 9;
+    camera.position.z = 8.1;
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
     host.appendChild(renderer.domElement);
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab";
 
     const core = new THREE.Mesh(
       new THREE.TorusKnotGeometry(1.55, 0.48, 180, 28),
-      new THREE.MeshStandardMaterial({ color: 0x7c3aed, roughness: 0.25, metalness: 0.65, wireframe: true, transparent: true, opacity: 0.9 })
+      new THREE.MeshStandardMaterial({ color: 0xf0a03c, roughness: 0.3, metalness: 0.7, wireframe: true, transparent: true, opacity: 0.88 })
     );
     const inner = new THREE.Mesh(
       new THREE.IcosahedronGeometry(1.05, 1),
-      new THREE.MeshStandardMaterial({ color: 0x22d3ee, roughness: 0.15, metalness: 0.8, flatShading: true, transparent: true, opacity: 0.85 })
+      new THREE.MeshStandardMaterial({ color: 0xff7a45, roughness: 0.18, metalness: 0.75, flatShading: true, transparent: true, opacity: 0.85 })
     );
     scene.add(core, inner);
 
     const shards: THREE.Mesh[] = [];
     const shardGeo = new THREE.OctahedronGeometry(0.22, 0);
-    const cols = [0xf472b6, 0x67e8f9, 0xa78bfa, 0xfbbf24, 0x34d399];
+    const cols = [0xf5b544, 0xe07a3f, 0xffd98a, 0xc96f4a, 0xa3b18a];
     for (let i = 0; i < 14; i++) {
       const m = new THREE.Mesh(shardGeo, new THREE.MeshStandardMaterial({ color: cols[i % cols.length], roughness: 0.3, metalness: 0.6, flatShading: true }));
       const a = (i / 14) * Math.PI * 2;
@@ -38,15 +38,15 @@ export default function Hero3D() {
       shards.push(m); scene.add(m);
     }
     const pGeo = new THREE.BufferGeometry();
-    const N = 700, pos = new Float32Array(N * 3);
+    const N = 550, pos = new Float32Array(N * 3);
     for (let i = 0; i < N; i++) { pos[i * 3] = (Math.random() - 0.5) * 16; pos[i * 3 + 1] = (Math.random() - 0.5) * 10; pos[i * 3 + 2] = (Math.random() - 0.5) * 6 - 2; }
     pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-    const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0x93c5fd, size: 0.035, transparent: true, opacity: 0.75 }));
+    const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xfcd9a8, size: 0.035, transparent: true, opacity: 0.7 }));
     scene.add(particles);
 
-    scene.add(new THREE.AmbientLight(0xffffff, 0.55));
-    const key = new THREE.PointLight(0x8b5cf6, 60); key.position.set(5, 4, 6); scene.add(key);
-    const rim = new THREE.PointLight(0x22d3ee, 45); rim.position.set(-6, -3, 4); scene.add(rim);
+    scene.add(new THREE.AmbientLight(0xfff1dd, 0.5));
+    const key = new THREE.PointLight(0xf59e0b, 70); key.position.set(5, 4, 6); scene.add(key);
+    const rim = new THREE.PointLight(0xff8a5c, 42); rim.position.set(-6, -3, 4); scene.add(rim);
 
     let mx = 0, my = 0, dragX = 0, dragY = 0, dragging = false, lx = 0, ly = 0, vel = 0;
     const onMove = (e: PointerEvent) => {
@@ -101,10 +101,10 @@ export default function Hero3D() {
     };
   }, []);
   return (
-    <div className="relative">
-      <div ref={ref} className="h-[340px] sm:h-[440px] w-full" role="img"
+    <div className="relative"><div className="hero-glow" aria-hidden />
+      <div ref={ref} className="relative h-[300px] sm:h-[470px] w-full" role="img"
         aria-label="Interactive 3D wireframe sculpture — drag to spin it" />
-      <p className="text-center font-mono text-xs text-slate-500 -mt-2">drag to spin · move to parallax</p>
+      <p className="text-center font-mono text-xs text-stone-400 -mt-1">drag to spin · move to parallax</p>
     </div>
   );
 }
